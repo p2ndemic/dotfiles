@@ -1,7 +1,3 @@
-https://aur.archlinux.org/packages/wlroots-hidpi-xprop-git  
-https://aur.archlinux.org/packages/xorg-xwayland-hidpi-xprop
-
-
 1. Cимволы из категории Box Drawing:
 https://symbl.cc/en/unicode/blocks/box-drawing/
 
